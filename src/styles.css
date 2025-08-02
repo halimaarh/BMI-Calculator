@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: #f0f4f8;
+  color: #000;
+}
+
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: var(--bg-color, #fff);
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+}
+
+.form label {
+  display: block;
+  margin-top: 15px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background-color: #999;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 1rem;
+  background: #e6f2ff;
+  border-left: 5px solid #0077cc;
+}
+
+.theme-toggle {
+  background: #444;
+  color: #fff;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+body.dark .container {
+  background-color: #1e1e1e;
+}
+
+body.dark input,
+body.dark select {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+body.dark label {
+  color: #fff;
+}
+
+body.dark button {
+  background-color: #3399ff;
+  color: white;
+}
+
+body.dark .secondary {
+  background-color: #777;
+}
+
+body.dark .result {
+  background-color: #222;
+  border-left: 5px solid #3399ff;
+}
+
+body.dark .error {
+  color: #ff6b6b;
+}
